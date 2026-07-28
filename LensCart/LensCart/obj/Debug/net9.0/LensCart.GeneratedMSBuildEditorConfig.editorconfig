@@ -1,0 +1,308 @@
+is_global = true
+build_property.TargetFramework = net9.0
+build_property.TargetFramework = net9.0
+build_property.TargetPlatformMinVersion = 
+build_property.TargetPlatformMinVersion = 
+build_property.UsingMicrosoftNETSdkWeb = true
+build_property.UsingMicrosoftNETSdkWeb = true
+build_property.ProjectTypeGuids = 
+build_property.ProjectTypeGuids = 
+build_property.InvariantGlobalization = 
+build_property.InvariantGlobalization = 
+build_property.PlatformNeutralAssembly = 
+build_property.PlatformNeutralAssembly = 
+build_property.EnforceExtendedAnalyzerRules = 
+build_property.EnforceExtendedAnalyzerRules = 
+build_property._SupportedPlatformList = Linux,macOS,Windows
+build_property._SupportedPlatformList = Linux,macOS,Windows
+build_property.TargetFrameworkIdentifier = .NETCoreApp
+build_property.TargetFrameworkVersion = v9.0
+build_property.EntryPointFilePath = 
+build_property.RootNamespace = LensCart
+build_property.RootNamespace = LensCart
+build_property.ProjectDir = D:\HTTT2311055\HocKy3_2025-2026\XDHTTMDT\Web-Ban-May-Anh\LensCart\LensCart\
+build_property.EnableComHosting = 
+build_property.EnableGeneratedComInterfaceComImportInterop = 
+build_property.RazorLangVersion = 9.0
+build_property.SupportLocalizedComponentNames = 
+build_property.GenerateRazorMetadataSourceChecksumAttributes = 
+build_property.MSBuildProjectDirectory = D:\HTTT2311055\HocKy3_2025-2026\XDHTTMDT\Web-Ban-May-Anh\LensCart\LensCart
+build_property._RazorSourceGeneratorDebug = 
+build_property.EffectiveAnalysisLevelStyle = 9.0
+build_property.EnableCodeStyleSeverity = 
+
+[D:/HTTT2311055/HocKy3_2025-2026/XDHTTMDT/Web-Ban-May-Anh/LensCart/LensCart/Views/Admin/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQWRtaW5cSW5kZXguY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/HTTT2311055/HocKy3_2025-2026/XDHTTMDT/Web-Ban-May-Anh/LensCart/LensCart/Views/Admin/_AdminLayout.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQWRtaW5cX0FkbWluTGF5b3V0LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/HTTT2311055/HocKy3_2025-2026/XDHTTMDT/Web-Ban-May-Anh/LensCart/LensCart/Views/ChiTietDonHangs/Create.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQ2hpVGlldERvbkhhbmdzXENyZWF0ZS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/HTTT2311055/HocKy3_2025-2026/XDHTTMDT/Web-Ban-May-Anh/LensCart/LensCart/Views/ChiTietDonHangs/Delete.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQ2hpVGlldERvbkhhbmdzXERlbGV0ZS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/HTTT2311055/HocKy3_2025-2026/XDHTTMDT/Web-Ban-May-Anh/LensCart/LensCart/Views/ChiTietDonHangs/Details.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQ2hpVGlldERvbkhhbmdzXERldGFpbHMuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/HTTT2311055/HocKy3_2025-2026/XDHTTMDT/Web-Ban-May-Anh/LensCart/LensCart/Views/ChiTietDonHangs/Edit.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQ2hpVGlldERvbkhhbmdzXEVkaXQuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/HTTT2311055/HocKy3_2025-2026/XDHTTMDT/Web-Ban-May-Anh/LensCart/LensCart/Views/ChiTietDonHangs/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQ2hpVGlldERvbkhhbmdzXEluZGV4LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/HTTT2311055/HocKy3_2025-2026/XDHTTMDT/Web-Ban-May-Anh/LensCart/LensCart/Views/ChiTietGioHangs/Create.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQ2hpVGlldEdpb0hhbmdzXENyZWF0ZS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/HTTT2311055/HocKy3_2025-2026/XDHTTMDT/Web-Ban-May-Anh/LensCart/LensCart/Views/ChiTietGioHangs/Delete.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQ2hpVGlldEdpb0hhbmdzXERlbGV0ZS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/HTTT2311055/HocKy3_2025-2026/XDHTTMDT/Web-Ban-May-Anh/LensCart/LensCart/Views/ChiTietGioHangs/Details.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQ2hpVGlldEdpb0hhbmdzXERldGFpbHMuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/HTTT2311055/HocKy3_2025-2026/XDHTTMDT/Web-Ban-May-Anh/LensCart/LensCart/Views/ChiTietGioHangs/Edit.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQ2hpVGlldEdpb0hhbmdzXEVkaXQuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/HTTT2311055/HocKy3_2025-2026/XDHTTMDT/Web-Ban-May-Anh/LensCart/LensCart/Views/ChiTietGioHangs/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQ2hpVGlldEdpb0hhbmdzXEluZGV4LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/HTTT2311055/HocKy3_2025-2026/XDHTTMDT/Web-Ban-May-Anh/LensCart/LensCart/Views/DanhGias/Create.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcRGFuaEdpYXNcQ3JlYXRlLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/HTTT2311055/HocKy3_2025-2026/XDHTTMDT/Web-Ban-May-Anh/LensCart/LensCart/Views/DanhGias/Delete.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcRGFuaEdpYXNcRGVsZXRlLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/HTTT2311055/HocKy3_2025-2026/XDHTTMDT/Web-Ban-May-Anh/LensCart/LensCart/Views/DanhGias/Details.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcRGFuaEdpYXNcRGV0YWlscy5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/HTTT2311055/HocKy3_2025-2026/XDHTTMDT/Web-Ban-May-Anh/LensCart/LensCart/Views/DanhGias/Edit.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcRGFuaEdpYXNcRWRpdC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/HTTT2311055/HocKy3_2025-2026/XDHTTMDT/Web-Ban-May-Anh/LensCart/LensCart/Views/DanhGias/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcRGFuaEdpYXNcSW5kZXguY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/HTTT2311055/HocKy3_2025-2026/XDHTTMDT/Web-Ban-May-Anh/LensCart/LensCart/Views/DanhMucs/Create.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcRGFuaE11Y3NcQ3JlYXRlLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/HTTT2311055/HocKy3_2025-2026/XDHTTMDT/Web-Ban-May-Anh/LensCart/LensCart/Views/DanhMucs/Delete.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcRGFuaE11Y3NcRGVsZXRlLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/HTTT2311055/HocKy3_2025-2026/XDHTTMDT/Web-Ban-May-Anh/LensCart/LensCart/Views/DanhMucs/Details.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcRGFuaE11Y3NcRGV0YWlscy5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/HTTT2311055/HocKy3_2025-2026/XDHTTMDT/Web-Ban-May-Anh/LensCart/LensCart/Views/DanhMucs/Edit.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcRGFuaE11Y3NcRWRpdC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/HTTT2311055/HocKy3_2025-2026/XDHTTMDT/Web-Ban-May-Anh/LensCart/LensCart/Views/DanhMucs/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcRGFuaE11Y3NcSW5kZXguY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/HTTT2311055/HocKy3_2025-2026/XDHTTMDT/Web-Ban-May-Anh/LensCart/LensCart/Views/DonHangs/Create.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcRG9uSGFuZ3NcQ3JlYXRlLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/HTTT2311055/HocKy3_2025-2026/XDHTTMDT/Web-Ban-May-Anh/LensCart/LensCart/Views/DonHangs/Delete.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcRG9uSGFuZ3NcRGVsZXRlLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/HTTT2311055/HocKy3_2025-2026/XDHTTMDT/Web-Ban-May-Anh/LensCart/LensCart/Views/DonHangs/Details.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcRG9uSGFuZ3NcRGV0YWlscy5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/HTTT2311055/HocKy3_2025-2026/XDHTTMDT/Web-Ban-May-Anh/LensCart/LensCart/Views/DonHangs/Edit.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcRG9uSGFuZ3NcRWRpdC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/HTTT2311055/HocKy3_2025-2026/XDHTTMDT/Web-Ban-May-Anh/LensCart/LensCart/Views/DonHangs/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcRG9uSGFuZ3NcSW5kZXguY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/HTTT2311055/HocKy3_2025-2026/XDHTTMDT/Web-Ban-May-Anh/LensCart/LensCart/Views/GioHangs/Create.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcR2lvSGFuZ3NcQ3JlYXRlLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/HTTT2311055/HocKy3_2025-2026/XDHTTMDT/Web-Ban-May-Anh/LensCart/LensCart/Views/GioHangs/Delete.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcR2lvSGFuZ3NcRGVsZXRlLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/HTTT2311055/HocKy3_2025-2026/XDHTTMDT/Web-Ban-May-Anh/LensCart/LensCart/Views/GioHangs/Details.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcR2lvSGFuZ3NcRGV0YWlscy5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/HTTT2311055/HocKy3_2025-2026/XDHTTMDT/Web-Ban-May-Anh/LensCart/LensCart/Views/GioHangs/Edit.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcR2lvSGFuZ3NcRWRpdC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/HTTT2311055/HocKy3_2025-2026/XDHTTMDT/Web-Ban-May-Anh/LensCart/LensCart/Views/GioHangs/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcR2lvSGFuZ3NcSW5kZXguY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/HTTT2311055/HocKy3_2025-2026/XDHTTMDT/Web-Ban-May-Anh/LensCart/LensCart/Views/Home/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSG9tZVxJbmRleC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/HTTT2311055/HocKy3_2025-2026/XDHTTMDT/Web-Ban-May-Anh/LensCart/LensCart/Views/Home/Privacy.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSG9tZVxQcml2YWN5LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/HTTT2311055/HocKy3_2025-2026/XDHTTMDT/Web-Ban-May-Anh/LensCart/LensCart/Views/NguoiDungs/Create.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTmd1b2lEdW5nc1xDcmVhdGUuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/HTTT2311055/HocKy3_2025-2026/XDHTTMDT/Web-Ban-May-Anh/LensCart/LensCart/Views/NguoiDungs/Delete.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTmd1b2lEdW5nc1xEZWxldGUuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/HTTT2311055/HocKy3_2025-2026/XDHTTMDT/Web-Ban-May-Anh/LensCart/LensCart/Views/NguoiDungs/Details.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTmd1b2lEdW5nc1xEZXRhaWxzLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/HTTT2311055/HocKy3_2025-2026/XDHTTMDT/Web-Ban-May-Anh/LensCart/LensCart/Views/NguoiDungs/Edit.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTmd1b2lEdW5nc1xFZGl0LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/HTTT2311055/HocKy3_2025-2026/XDHTTMDT/Web-Ban-May-Anh/LensCart/LensCart/Views/NguoiDungs/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTmd1b2lEdW5nc1xJbmRleC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/HTTT2311055/HocKy3_2025-2026/XDHTTMDT/Web-Ban-May-Anh/LensCart/LensCart/Views/SanPhams/Create.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2FuUGhhbXNcQ3JlYXRlLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/HTTT2311055/HocKy3_2025-2026/XDHTTMDT/Web-Ban-May-Anh/LensCart/LensCart/Views/SanPhams/Delete.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2FuUGhhbXNcRGVsZXRlLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/HTTT2311055/HocKy3_2025-2026/XDHTTMDT/Web-Ban-May-Anh/LensCart/LensCart/Views/SanPhams/Details.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2FuUGhhbXNcRGV0YWlscy5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/HTTT2311055/HocKy3_2025-2026/XDHTTMDT/Web-Ban-May-Anh/LensCart/LensCart/Views/SanPhams/Edit.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2FuUGhhbXNcRWRpdC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/HTTT2311055/HocKy3_2025-2026/XDHTTMDT/Web-Ban-May-Anh/LensCart/LensCart/Views/SanPhams/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2FuUGhhbXNcSW5kZXguY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/HTTT2311055/HocKy3_2025-2026/XDHTTMDT/Web-Ban-May-Anh/LensCart/LensCart/Views/Shared/Error.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXEVycm9yLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/HTTT2311055/HocKy3_2025-2026/XDHTTMDT/Web-Ban-May-Anh/LensCart/LensCart/Views/Shared/_ValidationScriptsPartial.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXF9WYWxpZGF0aW9uU2NyaXB0c1BhcnRpYWwuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/HTTT2311055/HocKy3_2025-2026/XDHTTMDT/Web-Ban-May-Anh/LensCart/LensCart/Views/ThanhToans/Create.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcVGhhbmhUb2Fuc1xDcmVhdGUuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/HTTT2311055/HocKy3_2025-2026/XDHTTMDT/Web-Ban-May-Anh/LensCart/LensCart/Views/ThanhToans/Delete.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcVGhhbmhUb2Fuc1xEZWxldGUuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/HTTT2311055/HocKy3_2025-2026/XDHTTMDT/Web-Ban-May-Anh/LensCart/LensCart/Views/ThanhToans/Details.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcVGhhbmhUb2Fuc1xEZXRhaWxzLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/HTTT2311055/HocKy3_2025-2026/XDHTTMDT/Web-Ban-May-Anh/LensCart/LensCart/Views/ThanhToans/Edit.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcVGhhbmhUb2Fuc1xFZGl0LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/HTTT2311055/HocKy3_2025-2026/XDHTTMDT/Web-Ban-May-Anh/LensCart/LensCart/Views/ThanhToans/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcVGhhbmhUb2Fuc1xJbmRleC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/HTTT2311055/HocKy3_2025-2026/XDHTTMDT/Web-Ban-May-Anh/LensCart/LensCart/Views/ThuongHieus/Create.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcVGh1b25nSGlldXNcQ3JlYXRlLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/HTTT2311055/HocKy3_2025-2026/XDHTTMDT/Web-Ban-May-Anh/LensCart/LensCart/Views/ThuongHieus/Delete.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcVGh1b25nSGlldXNcRGVsZXRlLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/HTTT2311055/HocKy3_2025-2026/XDHTTMDT/Web-Ban-May-Anh/LensCart/LensCart/Views/ThuongHieus/Details.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcVGh1b25nSGlldXNcRGV0YWlscy5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/HTTT2311055/HocKy3_2025-2026/XDHTTMDT/Web-Ban-May-Anh/LensCart/LensCart/Views/ThuongHieus/Edit.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcVGh1b25nSGlldXNcRWRpdC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/HTTT2311055/HocKy3_2025-2026/XDHTTMDT/Web-Ban-May-Anh/LensCart/LensCart/Views/ThuongHieus/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcVGh1b25nSGlldXNcSW5kZXguY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/HTTT2311055/HocKy3_2025-2026/XDHTTMDT/Web-Ban-May-Anh/LensCart/LensCart/Views/VaiTroes/Create.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcVmFpVHJvZXNcQ3JlYXRlLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/HTTT2311055/HocKy3_2025-2026/XDHTTMDT/Web-Ban-May-Anh/LensCart/LensCart/Views/VaiTroes/Delete.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcVmFpVHJvZXNcRGVsZXRlLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/HTTT2311055/HocKy3_2025-2026/XDHTTMDT/Web-Ban-May-Anh/LensCart/LensCart/Views/VaiTroes/Details.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcVmFpVHJvZXNcRGV0YWlscy5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/HTTT2311055/HocKy3_2025-2026/XDHTTMDT/Web-Ban-May-Anh/LensCart/LensCart/Views/VaiTroes/Edit.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcVmFpVHJvZXNcRWRpdC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/HTTT2311055/HocKy3_2025-2026/XDHTTMDT/Web-Ban-May-Anh/LensCart/LensCart/Views/VaiTroes/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcVmFpVHJvZXNcSW5kZXguY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/HTTT2311055/HocKy3_2025-2026/XDHTTMDT/Web-Ban-May-Anh/LensCart/LensCart/Views/YeuThiches/Create.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcWWV1VGhpY2hlc1xDcmVhdGUuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/HTTT2311055/HocKy3_2025-2026/XDHTTMDT/Web-Ban-May-Anh/LensCart/LensCart/Views/YeuThiches/Delete.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcWWV1VGhpY2hlc1xEZWxldGUuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/HTTT2311055/HocKy3_2025-2026/XDHTTMDT/Web-Ban-May-Anh/LensCart/LensCart/Views/YeuThiches/Details.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcWWV1VGhpY2hlc1xEZXRhaWxzLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/HTTT2311055/HocKy3_2025-2026/XDHTTMDT/Web-Ban-May-Anh/LensCart/LensCart/Views/YeuThiches/Edit.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcWWV1VGhpY2hlc1xFZGl0LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/HTTT2311055/HocKy3_2025-2026/XDHTTMDT/Web-Ban-May-Anh/LensCart/LensCart/Views/YeuThiches/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcWWV1VGhpY2hlc1xJbmRleC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/HTTT2311055/HocKy3_2025-2026/XDHTTMDT/Web-Ban-May-Anh/LensCart/LensCart/Views/_ViewImports.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcX1ZpZXdJbXBvcnRzLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/HTTT2311055/HocKy3_2025-2026/XDHTTMDT/Web-Ban-May-Anh/LensCart/LensCart/Views/_ViewStart.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcX1ZpZXdTdGFydC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/HTTT2311055/HocKy3_2025-2026/XDHTTMDT/Web-Ban-May-Anh/LensCart/LensCart/Views/Shared/_Layout.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXF9MYXlvdXQuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = b-gsqim25xwl

@@ -1,0 +1,103 @@
+@model IEnumerable<LensCart.Models.NguoiDung>
+
+@{
+    ViewData["Title"] = "Index";
+}
+@{
+    Layout = "~/Views/Admin/_AdminLayout.cshtml";
+}
+<h1>Index</h1>
+
+<p>
+    <a asp-action="Create">Create New</a>
+</p>
+<table class="table">
+    <thead>
+        <tr>
+            <th>
+                @Html.DisplayNameFor(model => model.maVaiTro)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.hoTen)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.email)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.matKhau)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.soDienThoai)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.diaChi)
+            </th>
+            @* <th>
+                @Html.DisplayNameFor(model => model.VaiTro)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.DonHangs)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.GioHangs)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.DanhGias)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.YeuThiches)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.GioHang)
+            </th> *@
+            <th></th>
+        </tr>
+    </thead>
+    <tbody>
+@foreach (var item in Model) {
+        <tr>
+            <td>
+                @Html.DisplayFor(model => item.maVaiTro)
+            </td>
+            <td>
+                @Html.DisplayFor(model => item.hoTen)
+            </td>
+            <td>
+                @Html.DisplayFor(model => item.email)
+            </td>
+            <td>
+                @Html.DisplayFor(model => item.matKhau)
+            </td>
+            <td>
+                @Html.DisplayFor(model => item.soDienThoai)
+            </td>
+            <td>
+                @Html.DisplayFor(model => item.diaChi)
+            </td>
+            @* <td>
+                @Html.DisplayFor(model => item.VaiTro)
+            </td>
+            <td>
+                @Html.DisplayFor(model => item.DonHangs)
+            </td>
+            <td>
+                @Html.DisplayFor(model => item.GioHangs)
+            </td>
+            <td>
+                @Html.DisplayFor(model => item.DanhGias)
+            </td>
+            <td>
+                @Html.DisplayFor(model => item.YeuThiches)
+            </td>
+            <td>
+                @Html.DisplayFor(model => item.GioHang)
+            </td> *@
+            <td>
+                <a asp-action="Edit" asp-route-manguoidung="@item.maNguoiDung">Edit</a> |
+                <a asp-action="Details" asp-route-manguoidung="@item.maNguoiDung">Details</a> |
+                <a asp-action="Delete" asp-route-manguoidung="@item.maNguoiDung">Delete</a>
+            </td>
+        </tr>
+}
+    </tbody>
+</table>

@@ -1,0 +1,47 @@
+﻿@model LensCart.Models.DanhMuc
+
+@{
+    ViewData["Title"] = "Create";
+}
+
+@{
+    Layout = "~/Views/Admin/_AdminLayout.cshtml";
+}
+
+<h1>Create</h1>
+
+<h4>DanhMuc</h4>
+<hr />
+<div class="row">
+    <div class="col-md-4">
+        <form asp-action="Create" >
+            @* <div asp-validation-summary="ModelOnly" class="text-danger"></div> *@
+            <div asp-validation-summary="All" class="text-danger"></div>
+
+            <div class="form-group">
+                <label asp-for="tenDanhMuc" class="control-label">Tên danh mục</label>
+                <input asp-for="tenDanhMuc" class="form-control" />
+                <span asp-validation-for="tenDanhMuc" class="text-danger"></span>
+            </div>
+
+            <div class="form-group">
+                <label asp-for="moTa" class="control-label">Mô tả</label>
+                <input asp-for="moTa" class="form-control" />
+                <span asp-validation-for="moTa" class="text-danger"></span>
+            </div>
+
+            @* <div class="form-group">
+                <label asp-for="SanPhams" class="control-label"></label>
+                <input asp-for="SanPhams" class="form-control" />
+                <span asp-validation-for="SanPhams" class="text-danger"></span>
+            </div> *@
+            <div class="form-group">
+                <input type="submit" value="Create" class="btn btn-primary" />
+            </div>
+        </form>
+    </div>
+</div>
+
+<div>
+    <a asp-action="Index">Back to List</a>
+</div>

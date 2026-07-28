@@ -1,0 +1,61 @@
+﻿@model IEnumerable<LensCart.Models.YeuThich>
+
+@{
+    ViewData["Title"] = "Index";
+}
+@{
+    Layout = "~/Views/Admin/_AdminLayout.cshtml";
+}
+<h1>Index</h1>
+
+<p>
+    <a asp-action="Create">Create New</a>
+</p>
+<table class="table">
+    <thead>
+        <tr>
+            <th>
+                @Html.DisplayNameFor(model => model.maSanPham)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.maNguoiDung)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.ngayThem)
+            </th>
+            @* <th>
+                @Html.DisplayNameFor(model => model.SanPham)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.NguoiDung)
+            </th> *@
+            <th>Tùy chọn</th>
+        </tr>
+    </thead>
+    <tbody>
+@foreach (var item in Model) {
+        <tr>
+            <td>
+                @Html.DisplayFor(model => item.maSanPham)
+            </td>
+            <td>
+                @Html.DisplayFor(model => item.maNguoiDung)
+            </td>
+            <td>
+                @Html.DisplayFor(model => item.ngayThem)
+            </td>
+            @* <td>
+                @Html.DisplayFor(model => item.SanPham)
+            </td>
+            <td>
+                @Html.DisplayFor(model => item.NguoiDung)
+            </td> *@
+            <td>
+                <a asp-action="Edit" asp-route-mayeuthich="@item.maYeuThich">Edit</a> |
+                <a asp-action="Details" asp-route-mayeuthich="@item.maYeuThich">Details</a> |
+                <a asp-action="Delete" asp-route-mayeuthich="@item.maYeuThich">Delete</a>
+            </td>
+        </tr>
+}
+    </tbody>
+</table>

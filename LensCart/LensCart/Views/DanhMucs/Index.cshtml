@@ -1,0 +1,45 @@
+﻿@model IEnumerable<LensCart.Models.DanhMuc>
+
+@{
+    ViewData["Title"] = "Index";
+}
+@{
+    Layout = "~/Views/Admin/_AdminLayout.cshtml";
+}
+<h1>Index</h1>
+
+<p>
+    <a asp-action="Create">Create New</a>
+</p>
+<table class="table">
+    <thead>
+        <tr>
+            <th>
+                @* @Html.DisplayNameFor(model => model.tenDanhMuc) *@
+                Tên danh mục
+            </th>
+            <th>
+                @* @Html.DisplayNameFor(model => model.moTa) *@
+                Mô tả
+            </th>
+            <th></th>
+        </tr>
+    </thead>
+    <tbody>
+@foreach (var item in Model) {
+        <tr>
+            <td>
+                @Html.DisplayFor(model => item.tenDanhMuc)
+            </td>
+            <td>
+                @Html.DisplayFor(model => item.moTa)
+            </td>
+            <td>
+                <a asp-action="Edit" asp-route-madanhmuc="@item.maDanhMuc">Edit</a> |
+                    <a asp-action="Details" asp-route-madanhmuc="@item.maDanhMuc">Details</a> |
+                    <a asp-action="Delete" asp-route-madanhmuc="@item.maDanhMuc">Delete</a>
+            </td>
+        </tr>
+}
+    </tbody>
+</table>

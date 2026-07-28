@@ -1,0 +1,40 @@
+@model LensCart.Models.ThuongHieu
+
+@{
+    ViewData["Title"] = "Details";
+}
+@{
+    Layout = "~/Views/Admin/_AdminLayout.cshtml";
+}
+<h1>Details</h1>
+
+<div>
+    <h4>ThuongHieu</h4>
+    <hr />
+    <dl class="row">
+        <dt class = "col-sm-2">
+            @Html.DisplayNameFor(model => model.tenThuongHieu)
+        </dt>
+        <dd class = "col-sm-10">
+            @Html.DisplayFor(model => model.tenThuongHieu)
+        </dd>
+    </dl>
+        <dt class = "col-sm-2">
+            @Html.DisplayNameFor(model => model.quocGia)
+        </dt>
+        <dd class = "col-sm-10">
+            @Html.DisplayFor(model => model.quocGia)
+        </dd>
+    </dl>
+    @*     <dt class = "col-sm-2">
+            @Html.DisplayNameFor(model => model.SanPhams)
+        </dt>
+        <dd class = "col-sm-10">
+            @Html.DisplayFor(model => model.SanPhams)
+        </dd>
+    </dl> *@
+</div>
+<div>
+    <a asp-action="Edit" asp-route-id="@Model?.maThuongHieu">Edit</a> |
+    <a asp-action="Index">Back to List</a>
+</div>

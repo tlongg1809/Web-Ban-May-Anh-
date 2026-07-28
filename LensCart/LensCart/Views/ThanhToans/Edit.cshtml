@@ -1,0 +1,61 @@
+@model LensCart.Models.ThanhToan
+
+@{
+    ViewData["Title"] = "Edit";
+}
+@{
+    Layout = "~/Views/Admin/_AdminLayout.cshtml";
+}
+<h1>Edit</h1>
+
+<h4>ThanhToan</h4>
+<hr />
+<div class="row">
+    <div class="col-md-4">
+        <form asp-action="Edit">
+            <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+            <input type="hidden" asp-for="maThanhToan" />
+            <div class="form-group">
+                <label asp-for="maDonHang" class="control-label"></label>
+                <input asp-for="maDonHang" class="form-control" />
+                <span asp-validation-for="maDonHang" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="phuongThuc" class="control-label"></label>
+                <input asp-for="phuongThuc" class="form-control" />
+                <span asp-validation-for="phuongThuc" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="ngayThanhToan" class="control-label"></label>
+                <input asp-for="ngayThanhToan" class="form-control" />
+                <span asp-validation-for="ngayThanhToan" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="soTien" class="control-label"></label>
+                <input asp-for="soTien" class="form-control" />
+                <span asp-validation-for="soTien" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="trangThai" class="control-label"></label>
+                <input asp-for="trangThai" class="form-control" />
+                <span asp-validation-for="trangThai" class="text-danger"></span>
+            </div>
+            @* <div class="form-group">
+                <label asp-for="DonHang" class="control-label"></label>
+                <input asp-for="DonHang" class="form-control" />
+                <span asp-validation-for="DonHang" class="text-danger"></span>
+            </div> *@
+            <div class="form-group">
+                <input type="submit" value="Save" class="btn btn-primary" />
+            </div>
+        </form>
+    </div>
+</div>
+
+<div>
+    <a asp-action="Index">Back to List</a>
+</div>
+
+@section Scripts {
+    @{await Html.RenderPartialAsync("_ValidationScriptsPartial");}
+}

@@ -1,0 +1,64 @@
+﻿@model IEnumerable<LensCart.Models.ThanhToan>
+
+@{
+    ViewData["Title"] = "Index";
+}
+@{
+    Layout = "~/Views/Admin/_AdminLayout.cshtml";
+}
+<h1>Index</h1>
+
+<p>
+    <a asp-action="Create">Create New</a>
+</p>
+<table class="table">
+    <thead>
+        <tr>
+            <th>
+                @Html.DisplayNameFor(model => model.maDonHang)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.phuongThuc)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.ngayThanhToan)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.soTien)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.trangThai)
+            </th>
+            @* <th>
+                @Html.DisplayNameFor(model => model.DonHang)
+            </th> *@
+            <th>Tùy chọn</th>
+        </tr>
+    </thead>
+    <tbody>
+@foreach (var item in Model) {
+        <tr>
+            <td>
+                @Html.DisplayFor(model => item.maDonHang)
+            </td>
+            <td>
+                @Html.DisplayFor(model => item.phuongThuc)
+            </td>
+            <td>
+                @Html.DisplayFor(model => item.ngayThanhToan)
+            </td>
+            <td>
+                @Html.DisplayFor(model => item.soTien)
+            </td>
+            <td>
+                @Html.DisplayFor(model => item.trangThai)
+            </td>
+            <td>
+                <a asp-action="Edit" asp-route-mathanhtoan="@item.maThanhToan">Edit</a> |
+                <a asp-action="Details" asp-route-mathanhtoan="@item.maThanhToan">Details</a> |
+                <a asp-action="Delete" asp-route-mathanhtoan="@item.maThanhToan">Delete</a>
+            </td>
+        </tr>
+}
+    </tbody>
+</table>

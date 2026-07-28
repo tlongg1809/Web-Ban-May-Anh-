@@ -1,0 +1,102 @@
+﻿.side-bar-admin {
+    display: flex;
+    flex-direction: row;
+    min-height: 95vh;
+}
+
+.side-bar-admin-left {
+    width: 15%;
+    background: white;
+}
+
+.side-bar-admin-right {
+    width: 85%;
+    background: whitesmoke;
+    padding: 10px 10px;
+    max-height: 90vh; /* bạn có thể chỉnh giá trị phù hợp */
+    overflow-y: auto; /* bật thanh cuộn dọc */
+}
+
+.side-bar-admin-left-1 {
+    border-bottom: 1px solid #ececec;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 40px;
+    background: #ffffff;
+}
+
+    .side-bar-admin-left-1 a {
+        font-size: 20px;
+        font-weight: 700;
+        text-decoration: none;
+        color: #2563eb;
+        letter-spacing: .5px;
+        transition: .3s;
+    }
+
+        .side-bar-admin-left-1 a:hover {
+            color: #1d4ed8;
+        }
+
+.side-bar-admin-left-2 {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    margin: 8px;
+}
+
+.side-bar-admin-left-2-1 {
+    padding: 5px 20px;
+    text-decoration: none;
+    color: #374151;
+    font-size: 15px;
+    font-weight: 500;
+    border-radius: 8px;
+    transition: all .25s ease;
+    position: relative;
+}
+
+    .side-bar-admin-left-2-1:hover {
+        background: #f5f7fb;
+        color: #2563eb;
+        transform: translateX(4px);
+    }
+
+    .side-bar-admin-left-2-1::before {
+        content: "";
+        position: absolute;
+        left: 8px;
+        top: 50%;
+        transform: translateY(-50%);
+        width: 4px;
+        height: 0;
+        background: #2563eb;
+        border-radius: 20px;
+        transition: .25s;
+    }
+
+    .side-bar-admin-left-2-1:hover::before {
+        height: 60%;
+    }
+
+    .side-bar-admin-left-2-1:active {
+        background: #eef4ff;
+    }
+
+    .side-bar-admin-left-2-1.active {
+        background: #2563eb;
+        color: #fff;
+        font-weight: 600;
+    }
+
+        .side-bar-admin-left-2-1.active::before {
+            height: 60%;
+            background: #fff;
+        }
+
+        .side-bar-admin-left-2-1.active:hover {
+            background: #1d4ed8;
+            color: #fff;
+            transform: none;
+        }

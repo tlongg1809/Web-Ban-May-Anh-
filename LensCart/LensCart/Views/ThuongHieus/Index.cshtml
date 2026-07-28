@@ -1,0 +1,49 @@
+﻿@model IEnumerable<LensCart.Models.ThuongHieu>
+
+@{
+    ViewData["Title"] = "Index";
+}
+@{
+    Layout = "~/Views/Admin/_AdminLayout.cshtml";
+}
+<h1>Index</h1>
+
+<p>
+    <a asp-action="Create">Create New</a>
+</p>
+<table class="table">
+    <thead>
+        <tr>
+            <th>
+                @Html.DisplayNameFor(model => model.tenThuongHieu)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.quocGia)
+            </th>
+            @* <th>
+                @Html.DisplayNameFor(model => model.SanPhams)
+            </th> *@
+            <th>Tùy chọn</th>
+        </tr>
+    </thead>
+    <tbody>
+@foreach (var item in Model) {
+        <tr>
+            <td>
+                @Html.DisplayFor(model => item.tenThuongHieu)
+            </td>
+            <td>
+                @Html.DisplayFor(model => item.quocGia)
+            </td>
+            @* <td>
+                @Html.DisplayFor(model => item.SanPhams)
+            </td> *@
+            <td>
+                <a asp-action="Edit" asp-route-id="@item.maThuongHieu">Edit</a> |
+                <a asp-action="Details" asp-route-id="@item.maThuongHieu">Details</a> |
+                <a asp-action="Delete" asp-route-id="@item.maThuongHieu">Delete</a>
+            </td>
+        </tr>
+}
+    </tbody>
+</table>

@@ -1,0 +1,50 @@
+@model LensCart.Models.GioHang
+
+@{
+    ViewData["Title"] = "Create";
+}
+@{
+    Layout = "~/Views/Admin/_AdminLayout.cshtml";
+}
+<h1>Create</h1>
+
+<h4>GioHang</h4>
+<hr />
+<div class="row">
+    <div class="col-md-4">
+        <form asp-action="Create">
+            <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+
+            <div class="form-group">
+                <label asp-for="maNguoiDung" class="control-label"></label>
+                <input asp-for="maNguoiDung" class="form-control" />
+                <span asp-validation-for="maNguoiDung" class="text-danger"></span>
+            </div>
+
+            <div class="form-group">
+                <label asp-for="ngayTao" class="control-label"></label>
+                <input asp-for="ngayTao" class="form-control" />
+                <span asp-validation-for="ngayTao" class="text-danger"></span>
+            </div>
+
+            @* <div class="form-group">
+                <label asp-for="NguoiDung" class="control-label"></label>
+                <input asp-for="NguoiDung" class="form-control" />
+                <span asp-validation-for="NguoiDung" class="text-danger"></span>
+            </div>
+
+            <div class="form-group">
+                <label asp-for="ChiTietGioHangs" class="control-label"></label>
+                <input asp-for="ChiTietGioHangs" class="form-control" />
+                <span asp-validation-for="ChiTietGioHangs" class="text-danger"></span>
+            </div> *@
+            <div class="form-group">
+                <input type="submit" value="Create" class="btn btn-primary" />
+            </div>
+        </form>
+    </div>
+</div>
+
+<div>
+    <a asp-action="Index">Back to List</a>
+</div>
